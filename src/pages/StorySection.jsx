@@ -3,7 +3,8 @@ import { assets, pageContent } from "../assets/pageContent";
 
 const StorySection = () => {
   return (
-    <div className=" h-auto w-full mx-4 md:mx-8 mt-10">
+    <div className="h-auto w-full px-4 md:px-8 mt-10 overflow-hidden">
+      {" "}
       <div className="grid grid-cols-1 lg:grid-cols-2 w-full max-w-[1202px] mx-auto gap-8">
         {/* left section image and tile card */}
         <div className="relative">
@@ -22,8 +23,11 @@ const StorySection = () => {
 
         {/* right section */}
         <div className="w-full flex justify-center">
-          <img src={assets.story_bg} alt="building bg"
-          className="w-full max-w-[500px] sm:max-w-[600px] lg:max-w-full h-auto object-cover object-center" />
+          <img
+            src={assets.story_bg}
+            alt="building bg"
+            className="w-full max-w-[500px] sm:max-w-[600px] lg:max-w-[500px] h-auto object-cover object-center"
+          />
         </div>
       </div>
     </div>
