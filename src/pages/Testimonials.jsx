@@ -22,7 +22,7 @@ const Testimonials = () => {
             prevEl: ".testimonial-prev",
             nextEl: ".testimonial-next",
           }}
-          className=" overflow-visible w-full"
+          className="overflow-visible w-full lg:h-130"
         >
           {pageContent.customerSection.testimonials.map((t, idx) => (
             <SwiperSlide key={idx} className="flex justify-center">
@@ -38,7 +38,10 @@ const Testimonials = () => {
                 </div>
 
                 {/* Overlay Card */}
-                <div className="lg:absolute relative bg-white w-60 sm:w-64 md:w-72 lg:w-64 xl:w-72 min-h-[160px] px-4 py-8 flex flex-col items-center text-center shadow-lg rounded-lg translate-x-0 lg:translate-x-1/2 lg:translate-y-1/1 mt-6 lg:mt-0">
+                <div
+                  className="lg:absolute relative bg-white w-60 sm:w-64 md:w-72 lg:w-64 xl:w-72 min-h-[160px] px-4 py-8 flex flex-col
+                 items-center text-center shadow-lg rounded-lg  lg:translate-x-1/2 lg:translate-y-1/1 mt-6 lg:mt-0"
+                >
                   <div
                     className="w-12 h-12 sm:w-14 sm:h-14 absolute flex items-center justify-center rounded-full 
                                top-0 left-1/2 -translate-y-1/2 -translate-x-1/2 bg-white shadow-md"
