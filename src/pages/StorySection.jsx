@@ -1,0 +1,33 @@
+import React from "react";
+import { assets, pageContent } from "../assets/pageContent";
+
+const StorySection = () => {
+  return (
+    <div className=" h-auto w-full mx-4 md:mx-8 mt-10">
+      <div className="grid grid-cols-1 lg:grid-cols-2 w-full max-w-[1202px] mx-auto gap-8">
+        {/* left section image and tile card */}
+        <div className="relative">
+          <h2 className="text-black font-semibold text-3xl sm:text-4xl lg:text-6xl leading-snug">
+            {pageContent.storySection.heading}
+          </h2>
+          <p className="text-gray-400 text-base lg:text-lg mt-2 lg:mt-4 leading-relaxed">
+            {pageContent.storySection.description}
+          </p>
+          <div className="mt-4 lg:mt-8 ">
+            <button className="bg-[#0A72AD] text-white px-6 py-3 font-semibold">
+              {pageContent.storySection.ctaButton}
+            </button>
+          </div>
+        </div>
+
+        {/* right section */}
+        <div className="w-full flex justify-center">
+          <img src={assets.story_bg} alt="building bg"
+          className="w-full max-w-[500px] sm:max-w-[600px] lg:max-w-full h-auto object-cover object-center" />
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default StorySection;
