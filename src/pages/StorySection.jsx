@@ -15,7 +15,7 @@ const StorySection = () => {
             {pageContent.storySection.description}
           </p>
           <div className="mt-4 lg:mt-8 ">
-            <button className="bg-[#0A72AD] text-white px-6 py-3 font-semibold">
+            <button className="bg-[#0A72AD] hover:bg-[#075988] text-white px-6 py-3 font-semibold cursor-pointer">
               {pageContent.storySection.ctaButton}
             </button>
           </div>

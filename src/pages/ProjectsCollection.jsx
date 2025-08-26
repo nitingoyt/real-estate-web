@@ -3,9 +3,9 @@ import { pageContent } from "../assets/pageContent";
 
 const ProjectsCollection = () => {
   return (
-    <div className="w-full min-h-screen px-4 md:px-8 mt-10">
+    <div className="w-full px-4 md:px-8 mt-10">
       <div className="w-full max-w-[1202px] mx-auto">
-        <div className="w-100">
+        <div className="w-full">
           <h2 className="text-black text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug font-semibold sm:text-left">
             {pageContent.projectCollectionSection.heading}
           </h2>
@@ -15,7 +15,7 @@ const ProjectsCollection = () => {
             (project, index) => (
               <div
                 key={index}
-                className="group relative w-full h-72 sm:h-80 md:h-96 lg:h-[480px] overflow-hidden"
+                className="group relative w-full  sm:h-80 md:h-96 lg:h-[480px] overflow-hidden"
               >
                 <img
                   src={project.image}
@@ -25,8 +25,9 @@ const ProjectsCollection = () => {
                 />
                 <div
                   className="absolute bottom-3 left-3 flex items-center justify-between bg-white px-3 gap-4 
-                  py-4 w-[90%] max-w-[320px]  opacity-0 group-hover:opacity-100 
-                  group-hover:translate-y-0 group-hover:bottom-6 transition-all duration-300"
+                  py-4 w-[90%] max-w-[320px] transition-all duration-300 opacity-100 translate-y-0 
+                  lg:opacity-0 lg:group-hover:opacity-100 lg:translate-y-4 lg:group-hover:translate-y-0 lg:bottom-6
+  "
                 >
                   <div className="">
                     <h3 className="font-semibold text-base lg:text-lg truncate max-w-[150px]">
@@ -36,7 +37,7 @@ const ProjectsCollection = () => {
                       {project.status}
                     </p>
                   </div>
-                  <button className="bg-[#0A72AD] text-white px-4 py-3 flex items-center justify-center font-semibold">
+                  <button className="bg-[#0A72AD] text-white px-4 py-3 flex items-center justify-center hover:bg-[#065584] cursor-pointer font-semibold">
                     <img
                       className="w-5 h-5 truncate cursor-pointer"
                       src={pageContent.projectCollectionSection.ctaButton_logo}

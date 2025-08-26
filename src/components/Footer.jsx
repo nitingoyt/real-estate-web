@@ -19,7 +19,7 @@ const Footer = () => {
             <p className="text-gray-400 text-base lg:text-lg mt-4 leading-relaxed">
               {pageContent.footerSection.about.description}
             </p>
-            <div className="flex gap-4 sm:flex-row mt-6 overflow-hidden">
+            <div className="flex gap-4 sm:flex-row h overflow-hidden">
               {pageContent.footerSection.about.socials.map((item, index) => (
                 <img
                   key={index}

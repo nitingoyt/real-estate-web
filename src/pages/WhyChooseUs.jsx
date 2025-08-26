@@ -3,7 +3,7 @@ import { pageContent } from "../assets/pageContent";
 
 const WhyChooseUs = () => {
   return (
-    <div className="w-full min-h-screen px-4 md:px-8 mt-10 bg-gray-50">
+    <div className="w-full min-h-screen px-4 md:px-8  mt-20 bg-gray-50">
       <div className=" w-full max-w-[1202px] mx-auto">
         {/* Heading & description */}
         <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -23,13 +23,13 @@ const WhyChooseUs = () => {
         {/* Difference items */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 md:gap-8 mt-8">
           {pageContent.differenceSection.items.map((item, index) => (
-            <div key={index} className="bg-white ">
+            <div key={index} className="bg-gray-50 p-3 lg:p-6 ">
               <div className="mb-6 rounded-full py-6 md:py-8 ">
                 <div className="w-16 h-16 sm:w-20 sm:h-20  flex items-center justify-center rounded-full overflow-hidden border-4 sm:border-8 mx-auto lg:mx-0 border-blue-200 bg-[#2387C0]">
                   <img src={item.logo} alt="" className="object-contain" />
                 </div>
               </div>
-              <div>
+              <div className="">
                 <h3 className="text-xl lg:text-2xl  text-left font-semibold text-gray-900">
                   {item.title}
                 </h3>
