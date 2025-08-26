@@ -5,7 +5,7 @@ import Testimonials from "../pages/Testimonials";
 
 const Footer = () => {
   return (
-    <div className="relative px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f] mt-150 sm:mt-200 lg:mt-100  ">
+    <div className="relative px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f] mt-140 sm:mt-100 md:mt-110 lg:mt-120  ">
       <div className="max-w-[1202px] mx-auto ">
         <div className="sm:relative translate-x-0 -translate-y-1/2">
           <Testimonials />
@@ -13,19 +13,19 @@ const Footer = () => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-18 justify-between text-white pb-10">
           {/* left section */}
           <div className="text-left ">
-            <h2 className="font-semibold text-base lg:text-lg ">
+            <h3 className="font-semibold text-base lg:text-lg ">
               {pageContent.footerSection.about.title}
-            </h2>
+            </h3>
             <p className="text-gray-400 text-base lg:text-lg mt-4 leading-relaxed">
               {pageContent.footerSection.about.description}
             </p>
-            <div className="flex gap-4 sm:flex-row h overflow-hidden">
+            <div className="flex py-4 gap-4 sm:flex-row  overflow-hidden">
               {pageContent.footerSection.about.socials.map((item, index) => (
                 <img
                   key={index}
                   src={item.icon}
                   alt={item.name}
-                  className="h-10 w-10 p-2 rounded-full bg-gray-700 overflow-visible"
+                  className="h-10 w-10 p-2 rounded-full object-contain  bg-gray-700 hover:bg-gray-900 transform hover:scale-125 transition-transform duration-300 cursor-pointer overflow-visible"
                 />
               ))}
             </div>

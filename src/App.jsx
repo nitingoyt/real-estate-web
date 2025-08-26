@@ -4,7 +4,7 @@ import Home from "./pages/Home";
 
 const App = () => {
   return (
-    <div>
+    <div className="min-h-screen w-full">
       <Routes>
         <Route path="/" element={<Home />} />      </Routes>
     </div>

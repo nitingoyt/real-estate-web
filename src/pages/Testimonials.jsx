@@ -78,10 +78,10 @@ const Testimonials = () => {
 
         {/* Navigation Buttons */}
         <div className="flex mt-8 lg:mt-10 justify-center lg:justify-end gap-6 lg:gap-10">
-          <button className="testimonial-prev w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer hover:bg-[#085b8a] ">
+          <button className="testimonial-prev w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer transition-colors duration-300 hover:bg-[#085b8a] ">
             <ArrowLeft size={18} className="text-white" />
           </button>
-          <button className="testimonial-next w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer hover:bg-[#085b8a] ">
+          <button className="testimonial-next w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer transition-colors duration-300 hover:bg-[#085b8a] ">
             <ArrowRight size={18} className="text-white" />
           </button>
         </div>

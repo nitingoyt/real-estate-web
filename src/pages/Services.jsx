@@ -4,7 +4,7 @@ import ServiceCard from "../components/ServiceCard";
 
 const Services = () => {
   return (
-    <div className="w-full px-4 md:px-8 mt-10  bg-gray-50">
+    <div className="w-full px-4 md:px-8 mt-10 ">
       <div className="w-full max-w-[1202px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2  ">
           <div className="py-6 md:py-8 lg:py-10 items-start ">
@@ -13,7 +13,7 @@ const Services = () => {
             </h2>
           </div>
           <div className="py-6 md:py-8 lg:py-10 ">
-            <p className=" text-gray-400 text-base sm:text-lg leading-loose lg:text-left">
+            <p className=" text-gray-400 hover:text-gray-500 transition duration-300 text-base sm:text-lg leading-loose lg:text-left">
               {pageContent.servicesSection.description}
             </p>
           </div>

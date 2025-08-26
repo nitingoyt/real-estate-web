@@ -3,9 +3,9 @@ import { pageContent } from "../assets/pageContent";
 
 const NewsUpdate = () => {
   return (
-    <div className="w-full min-h-screen px-4 md:px-8 mt-10">
+    <div className="w-full  px-4 md:px-8 mt-20">
       <div className=" w-full max-w-[1202px] mx-auto">
-        <h2 className="text-black font-semibold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+        <h2 className="text-black font-semibold text-2xl sm:text-3xl lg:text-5xl">
           {pageContent.newsSection.heading}
         </h2>
 

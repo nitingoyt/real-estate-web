@@ -3,7 +3,7 @@ import { pageContent } from "../assets/pageContent";
 
 const ProjectsCollection = () => {
   return (
-    <div className="w-full px-4 md:px-8 mt-10">
+    <div className="w-full px-4 md:px-8 mt-20">
       <div className="w-full max-w-[1202px] mx-auto">
         <div className="w-full">
           <h2 className="text-black text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug font-semibold sm:text-left">
@@ -21,7 +21,7 @@ const ProjectsCollection = () => {
                   src={project.image}
                   alt={project.title}
                   loading="lazy"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover transition duration-500 group-hover:blur-sm"
                 />
                 <div
                   className="absolute bottom-3 left-3 flex items-center justify-between bg-white px-3 gap-4 
@@ -33,7 +33,7 @@ const ProjectsCollection = () => {
                     <h3 className="font-semibold text-base lg:text-lg truncate max-w-[150px]">
                       {project.title}
                     </h3>
-                    <p className="lg:text-base text-sm text-gray-400 truncate max-w-[150px]">
+                    <p className="lg:text-base text-sm text-gray-400 hover:text-gray-500 truncate max-w-[150px]">
                       {project.status}
                     </p>
                   </div>

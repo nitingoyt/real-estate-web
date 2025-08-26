@@ -10,7 +10,7 @@ const Sponsers = () => {
             <img
               src={logo.url}
               alt={`client-logo-${idx}`}
-              className="max-h-full max-w-full object-contain opacity-70 hover:opacity-100 transition"
+              className="max-h-full max-w-full object-contain opacity-70 hover:opacity-100  transition"
             />
           </div>
         ))}
