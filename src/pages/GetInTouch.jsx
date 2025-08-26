@@ -33,7 +33,7 @@ const GetInTouch = () => {
         </div>
 
         {/* right section */}
-       <div className="relative flex flex-col justify-center px-2 lg:ml-20">
+        <div className="relative flex flex-col justify-center px-2 lg:ml-20">
           <h2 className="text-black font-semibold text-3xl sm:text-4xl md:text-5xl mb-4 sm:mb-6 leading-snug">
             {pageContent.teamSection.heading}
           </h2>
