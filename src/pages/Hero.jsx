@@ -6,7 +6,9 @@ const Hero = () => {
   return (
     <div className=" w-full overflow-hidden  ">
       <div className="px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]">
-        <Navbar />
+        <nav>
+          <Navbar />
+        </nav>
 
         <div className="flex flex-col lg:flex-row items-center lg:items-start w-full max-w-[1200px] mx-auto gap-12 md:gap-16 lg:gap-18 ">
           {/* LEFT: Hero Text */}

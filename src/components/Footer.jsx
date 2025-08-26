@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <div
       className="relative px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]
-                 mt-140 sm:mt-100 md:mt-110 lg:mt-100  "
+                 mt-140 sm:mt-100 md:mt-110 lg:mt-100"
     >
       <div className="max-w-[1202px] mx-auto ">
         <div className="sm:relative translate-x-0 -translate-y-1/2">

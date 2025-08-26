@@ -12,17 +12,32 @@ const Home = () => {
   return (
     <>
       {/*  HERO SECTION  */}
-
-      <Hero />
-
-      {/*  PAGE SECTIONS  */}
-      <Sponsers />
-      <Services />
-      <WhyChooseUs />
-      <GetInTouch />
-      <StorySection />
-      <NewsUpdate />
-      <ProjectsCollection />
+      <header>
+        <Hero />
+      </header>
+      <main>
+        <section>
+          <Sponsers />
+        </section>
+        <section id="services-section">
+          <Services />
+        </section>
+        <section id="ChooseUs-section">
+          <WhyChooseUs />
+        </section>
+        <section id="getintouch-section">
+          <GetInTouch />
+        </section>
+        <section id="Story-section">
+          <StorySection />
+        </section>
+        <section id="news-section">
+          <NewsUpdate />
+        </section>
+        <section id="Projects-section">
+          <ProjectsCollection />
+        </section>
+      </main>
 
       {/*  FOOTER  */}
       <footer>
