@@ -15,11 +15,17 @@ const Hero = () => {
               {pageContent.heroSection.heading}
             </h1>
 
-            <p className="text-gray-400 hover:text-gray-300 transition duration-300 text-lg max-w-md md:max-w-lg mt-6 leading-relaxed">
+            <p
+              className="text-gray-400 hover:text-gray-300 transition duration-300 text-lg max-w-md 
+                          md:max-w-lg mt-6 leading-relaxed"
+            >
               {pageContent.heroSection.subHeading}
             </p>
 
-            <button className="mt-8 bg-gradient-to-r from-[#60BBEE] to-[#0A72AD]  text-white hover:text-gray-800 duration-300  transition-colors font-semibold  px-4 py-2 md:px-6 md:py-3 text-sm md:text-base  cursor-pointer">
+            <button
+              className="mt-8 bg-gradient-to-r from-[#60BBEE] to-[#0A72AD] text-white hover:text-gray-800
+                               duration-300 transition-colors font-semibold px-4 py-2 md:px-6 md:py-3 text-sm md:text-base cursor-pointer"
+            >
               {pageContent.heroSection.ctaButton}
             </button>
 
@@ -29,9 +35,11 @@ const Hero = () => {
                 <div key={i} className="text-white">
                   <h2 className="text-4xl font-bold">
                     {stat.value}
-                    <span className="text-[#60BBEE] hover:text-[#2e99d7]">{pageContent.heroSection.plus}</span>
+                    <span className="text-[#60BBEE] hover:text-[#2e99d7]">
+                      {pageContent.heroSection.plus}
+                    </span>
                   </h2>
-                  <p className="text-gray-400 hover:text-gray-300 transition duration-300 font-semibold text-lg  mt-1">
+                  <p className="text-gray-400 hover:text-gray-300 transition duration-300 font-semibold text-lg mt-1">
                     {stat.label}
                   </p>
                 </div>
@@ -48,7 +56,11 @@ const Hero = () => {
             />
 
             {/* Info Box Overlay */}
-            <div className="lg:absolute relative w-full lg:w-auto bottom-0 md:-bottom-2 right-0 flex flex-col md:flex-row gap-4 md:gap-6 p-4 md:p-6 text-white shadow-2xl max-w-full lg:max-w-[745px] bg-gradient-to-r from-[#399FD8] via-[#0775B4] to-[#003756]">
+            <div
+              className="lg:absolute relative w-full lg:w-auto bottom-0 md:-bottom-2 right-0 flex flex-col md:flex-row
+                           gap-4 md:gap-6 p-4 md:p-6 text-white shadow-2xl max-w-full lg:max-w-[745px] bg-gradient-to-r
+                           from-[#399FD8] via-[#0775B4] to-[#003756]"
+            >
               {/* Left Info */}
               <div className="text-left">
                 <p className="font-medium text-sm lg:text-lg ">

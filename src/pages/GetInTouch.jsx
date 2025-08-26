@@ -41,7 +41,8 @@ const GetInTouch = () => {
             {pageContent.teamSection.description}
           </p>
           <div className="flex flex-wrap items-center gap-4 sm:gap-6 mt-6 sm:mt-8">
-            <button className="bg-[#0A72AD] text-white hover:text-gray-900 px-5 sm:px-6 py-2.5 sm:py-3 text-sm sm:text-base font-semibold  shadow hover:bg-[#095d8a] transition cursor-pointer">
+            <button className="bg-[#0A72AD] text-white hover:text-gray-900 px-5 sm:px-6 py-2.5 sm:py-3 text-sm 
+                               sm:text-base font-semibold cursor-pointer">
               {pageContent.teamSection.ctaButtons.label1}
             </button>
             <button className="text-black text-sm sm:text-lg font-semibold hover:text-[#0A72AD] transition cursor-pointer">
