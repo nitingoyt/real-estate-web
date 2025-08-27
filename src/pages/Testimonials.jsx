@@ -10,10 +10,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react";
 const Testimonials = () => {
   return (
     <div className="z-10 overflow-x-hidden xl:col-[1/-1] xl:row-[1/3]">
-      <div
-        className="mx-auto w-full max-w-[1200px] px-4 md:px-8 bg-gradient-to-b from-[#383838] to-[#0f0f0f] 
-    flex lg:flex-row flex-col items-center py-8 lg:py-16"
-      >
+      <div className="mx-auto w-full max-w-[1200px] px-4 md:px-8 bg-gradient-to-b from-[#383838] to-[#0f0f0f] flex lg:flex-row flex-col items-center py-8 lg:py-16">
         {/* LEFT SIDE */}
         <div className="w-full lg:w-1/2 flex justify-center items-center overflow-visible">
           <Swiper
