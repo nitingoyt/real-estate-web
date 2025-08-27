@@ -4,7 +4,7 @@ import { pageContent } from "../assets/pageContent";
 
 const Sponsers = () => {
   return (
-    <div className="w-full bg-white px-4 md:px-8 py-10">
+    <div className="w-full bg-white px-4 md:px-8 py-16">
       <div className="w-full max-w-[1202px] mx-auto ">
         <Marquee pauseOnHover speed={50} gradient={false}>
           <div className="flex items-center mr-10 space-x-10 ">

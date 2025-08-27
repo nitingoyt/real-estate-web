@@ -3,7 +3,7 @@ import { pageContent } from "../assets/pageContent";
 
 const NewsUpdate = () => {
   return (
-    <div className="w-full  px-4 md:px-8 mt-20">
+    <section className="w-full  px-4 md:px-8 py-16">
       <div className=" w-full max-w-[1202px] mx-auto">
         <h2 className="text-black font-semibold text-2xl sm:text-3xl lg:text-5xl">
           {pageContent.newsSection.heading}
@@ -40,7 +40,7 @@ const NewsUpdate = () => {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

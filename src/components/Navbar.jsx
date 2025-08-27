@@ -6,8 +6,8 @@ const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <nav className="w-full bg-transparent max-w-[1202px] mx-auto flex items-center justify-between py-6 relative z-50">
-      <div className="text-left">
+    <nav className="w-full bg-transparent max-w-[1202px] mx-auto flex items-center justify-between py-4 md:py-6 lg:py-8 px-4 lg:px-0 top-0 z-50 absolute inset-x-0">
+      <div className="text-left ">
         <p className="text-white font-medium text-[18px]">
           {pageContent.navbar.logo.title}
         </p>
@@ -41,7 +41,7 @@ const Navbar = () => {
       {isOpen && (
         <div className="fixed inset-0 bg-[#0a0a0a] flex flex-col items-center justify-center gap-8 z-50">
           <button
-            className="absolute top-10 right-4 text-white"
+            className="absolute top-8 right-4 text-white"
             onClick={() => setIsOpen(false)}
           >
             <X size={28} />

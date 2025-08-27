@@ -3,7 +3,7 @@ import { pageContent } from "../assets/pageContent";
 
 const ProjectsCollection = () => {
   return (
-    <div className="w-full px-4 md:px-8 mt-20">
+    <section className="w-full px-4 md:px-8 py-16">
       <div className="w-full max-w-[1202px] mx-auto">
         <div className="w-full">
           <h2 className="text-black text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug font-semibold sm:text-left">
@@ -50,7 +50,7 @@ const ProjectsCollection = () => {
           )}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

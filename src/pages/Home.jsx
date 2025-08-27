@@ -7,40 +7,30 @@ import NewsUpdate from "./NewsUpdate";
 import ProjectsCollection from "./ProjectsCollection";
 import Footer from "../components/Footer";
 import Hero from "./Hero";
+import Navbar from "../components/Navbar";
+import Testimonials from "./Testimonials";
 
 const Home = () => {
   return (
     <>
       {/*  HERO SECTION  */}
       <header>
-        <Hero />
+        <Navbar />
       </header>
       <main>
-        <section>
-          <Sponsers />
-        </section>
-        <section id="services-section">
-          <Services />
-        </section>
-        <section id="ChooseUs-section">
-          <WhyChooseUs />
-        </section>
-        <section id="getintouch-section">
-          <GetInTouch />
-        </section>
-        <section id="Story-section">
-          <StorySection />
-        </section>
-        <section id="news-section">
-          <NewsUpdate />
-        </section>
-        <section id="Projects-section">
-          <ProjectsCollection />
-        </section>
+        <Hero />
+        <Sponsers />
+        <Services />
+        <WhyChooseUs />
+        <GetInTouch />
+        <StorySection />
+        <NewsUpdate />
+        <ProjectsCollection />
       </main>
 
       {/*  FOOTER  */}
-      <footer>
+      <footer className="grid pt-18">
+        <Testimonials/>
         <Footer />
       </footer>
     </>

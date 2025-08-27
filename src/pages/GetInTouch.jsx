@@ -3,7 +3,7 @@ import { FaArrowRightLong } from "react-icons/fa6";
 
 const GetInTouch = () => {
   return (
-    <div className="px-4 md:px-8 w-full mt-20">
+    <section className="px-4 md:px-8 w-full py-16">
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 w-full max-w-[1202px] mx-auto">
         {/* left section image and tile card */}
         <div className="relative grid grid-cols-5 grid-rows-5 sm:grid-cols-4">
@@ -55,7 +55,7 @@ const GetInTouch = () => {
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

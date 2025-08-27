@@ -5,16 +5,12 @@ import Testimonials from "../pages/Testimonials";
 
 const Footer = () => {
   return (
-    <div
-      className="w-full h-auto px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]
-                 mt-140 sm:mt-100 md:mt-110 lg:mt-100 "
+    <nav
+      className="text-background bg-gradient-to-br from-[#474747] to-[#222222] py-12 lg:py-24 xl:col-[1/-1] xl:row-[2/5] xl:pt-120"
     >
-      <div className="max-w-[1202px] mx-auto ">
-        <div className="sm:relative translate-x-0 -translate-y-1/2">
-          <Testimonials />
-        </div>
+      <div className="max-w-[1202px] mx-auto px-4 lg:px-0 ">
         {/* Footer section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-18 justify-between translate-x-0 -translate-y-1/2  text-white pb-10">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-18 justify-between  text-white">
           {/* left section */}
           <div className="text-left ">
             <h3 className="font-semibold text-base lg:text-lg ">
@@ -74,7 +70,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </div>
+    </nav>
   );
 };
 

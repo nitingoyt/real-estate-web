@@ -3,15 +3,14 @@ import { assets, pageContent } from "../assets/pageContent";
 
 const StorySection = () => {
   return (
-    <div className="h-auto w-full px-4 md:px-8 mt-20 overflow-hidden">
-      {" "}
+    <section className="h-auto w-full px-4 md:px-8 py-16 overflow-hidden">
       <div className="grid grid-cols-1 lg:grid-cols-2 w-full max-w-[1202px] mx-auto gap-8">
         {/* left section image and tile card */}
         <div className="relative">
           <h2 className="text-black font-semibold text-3xl sm:text-4xl lg:text-5xl leading-snug">
             {pageContent.storySection.heading}
           </h2>
-          <p className="text-gray-400 text-base lg:text-lg mt-2 lg:mt-4 leading-relaxed">
+          <p className="text-gray-400 text-base lg:text-lg mt-2 lg:mt-4 leading-loose">
             {pageContent.storySection.description}
           </p>
           <div className="mt-4 lg:mt-8 ">
@@ -33,7 +32,7 @@ const StorySection = () => {
           />
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

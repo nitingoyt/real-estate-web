@@ -3,7 +3,7 @@ import { pageContent } from "../assets/pageContent";
 
 const WhyChooseUs = () => {
   return (
-    <div className="w-full  px-4 md:px-8  mt-20 ">
+    <section className="w-full  px-4 md:px-8  py-16  ">
       <div className=" w-full max-w-[1202px] mx-auto">
         {/* Heading & description */}
         <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -21,17 +21,17 @@ const WhyChooseUs = () => {
         </div>
 
         {/* Difference items */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8 md:gap-8 mt-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8 mt-8 ">
           {pageContent.differenceSection.items.map((item, index) => (
             <div key={index} className=" p-3 lg:p-6 ">
-              <div className="mb-6 rounded-full py-6 md:py-8 ">
+              <div className="mb-6 rounded-full ">
                 <div className="w-16 h-16 sm:w-20 sm:h-20  flex items-center justify-center rounded-full overflow-hidden border-4 sm:border-8 mx-auto
                  lg:mx-0 border-blue-200 bg-[#2387C0] hover:bg-[#1c71a2] transform hover:scale-115 transition-transform duration-300">
                   <img src={item.logo} alt="" className="object-contain " />
                 </div>
               </div>
               <div className="">
-                <h3 className="text-xl lg:text-2xl  text-left font-semibold text-gray-900">
+                <h3 className="text-xl lg:text-2xl text-left font-semibold text-gray-900">
                   {item.title}
                 </h3>
                 <p className="text-gray-400 hover:text-gray-500 transition duration-300 text-left text-base lg:text-lg leading-relaxed mt-2">
@@ -42,7 +42,7 @@ const WhyChooseUs = () => {
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 
