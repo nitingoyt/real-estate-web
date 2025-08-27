@@ -17,7 +17,7 @@ const Navbar = () => {
       </div>
 
       {/* Desktop Menu */}
-      <div className="hidden md:flex gap-12 text-gray-400">
+      <div className="hidden md:flex gap-6 md:gap-8 lg:gap-12 text-gray-400">
         {pageContent.navbar.menuItems.map((item, index) => (
           <p
             key={index}
@@ -39,12 +39,12 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {isOpen && (
-        <div className="fixed inset-0 bg-[#0a0a0a] flex flex-col items-center justify-center gap-8 z-40">
+        <div className="fixed inset-0 bg-[#0a0a0a] flex flex-col items-center justify-center gap-8 z-50">
           <button
-            className="absolute top-6 right-6 text-white"
+            className="absolute top-10 right-4 text-white"
             onClick={() => setIsOpen(false)}
           >
-            <X size={32} />
+            <X size={28} />
           </button>
 
           <div className="text-center">

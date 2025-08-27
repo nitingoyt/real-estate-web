@@ -6,14 +6,15 @@ import Testimonials from "../pages/Testimonials";
 const Footer = () => {
   return (
     <div
-      className="relative px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]
+      className="px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]
                  mt-140 sm:mt-100 md:mt-110 lg:mt-100"
     >
       <div className="max-w-[1202px] mx-auto ">
         <div className="sm:relative translate-x-0 -translate-y-1/2">
           <Testimonials />
         </div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-18 justify-between text-white pb-10">
+        {/* Footer section */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-18 justify-between translate-x-0 -translate-y-1/2  text-white pb-10">
           {/* left section */}
           <div className="text-left ">
             <h3 className="font-semibold text-base lg:text-lg ">

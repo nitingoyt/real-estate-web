@@ -15,18 +15,18 @@ const StorySection = () => {
             {pageContent.storySection.description}
           </p>
           <div className="mt-4 lg:mt-8 ">
-            <button className="bg-[#0A72AD] hover:text-gray-800 text-white px-6 py-3 font-semibold cursor-pointer">
+            <button className="bg-[#0A72AD] text-white shadow-blue-300 shadow-lg px-6 py-3 font-semibold cursor-pointer">
               {pageContent.storySection.ctaButton}
             </button>
           </div>
         </div>
 
         {/* right section */}
-        <div className="w-full flex justify-center">
+        <div className="w-full shadow-md flex justify-center">
           <img
             src={assets.story_bg}
             alt="building bg"
-            className="w-full max-w-[500px] sm:max-w-[600px] lg:max-w-[500px] h-auto object-cover object-center"
+            className="w-full  h-auto object-cover object-center"
           />
         </div>
       </div>

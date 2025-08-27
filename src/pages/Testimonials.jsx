@@ -30,7 +30,6 @@ const Testimonials = () => {
             <SwiperSlide key={idx} className="flex justify-center">
               {/* Testimonial Card */}
               <div className="relative flex flex-col sm:flex-row gap-4 justify-center items-center overflow-visible w-full max-w-md">
-                {/* Customer Image */}
                 <div className="w-40 sm:w-56 md:w-64 lg:w-72 xl:w-80">
                   <img
                     src={t.image}
@@ -41,7 +40,7 @@ const Testimonials = () => {
 
                 {/* Overlay Card */}
                 <div
-                  className="lg:absolute relative bg-white w-60 sm:w-64 md:w-72 lg:w-64 xl:w-72 min-h-[160px] px-4 py-8 flex flex-col
+                  className="lg:absolute relative bg-white w-60 sm:w-64 md:w-72 lg:w-64  min-h-[160px] px-4 py-8 flex flex-col
                              items-center text-center shadow-lg rounded-lg lg:translate-x-1/2 lg:translate-y-1/1 mt-6 lg:mt-0"
                 >
                   <div
@@ -70,7 +69,7 @@ const Testimonials = () => {
       </div>
 
       {/* RIGHT SIDE */}
-      <div className="w-full lg:w-1/2 grid justify-center  p-6 lg:p-12 text-white">
+      <div className="w-full lg:w-1/2 grid justify-center p-6 lg:p-12 text-white">
         <h2 className="text-xl sm:text-2xl md:text-3xl leading-loose lg:text-4xl font-bold mb-4">
           {pageContent.customerSection.heading}
         </h2>
@@ -78,14 +77,18 @@ const Testimonials = () => {
           {pageContent.customerSection.description}
         </p>
 
-        {/* Navigation Buttons */}
+        {/* Navigation Buttons desktop */}
         <div className="flex mt-8 lg:mt-10 justify-center lg:justify-end gap-6 lg:gap-10">
-          <button className="testimonial-prev w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer 
-                             transition-colors duration-300 hover:bg-[#085b8a] ">
+          <button
+            className="testimonial-prev w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer 
+                             transition-colors duration-300 hover:bg-[#085b8a] "
+          >
             <ArrowLeft size={18} className="text-white" />
           </button>
-          <button className="testimonial-next w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer
-                             transition-colors duration-300 hover:bg-[#085b8a] ">
+          <button
+            className="testimonial-next w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center cursor-pointer
+                             transition-colors duration-300 hover:bg-[#085b8a] "
+          >
             <ArrowRight size={18} className="text-white" />
           </button>
         </div>

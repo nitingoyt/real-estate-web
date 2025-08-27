@@ -5,14 +5,14 @@ import Navbar from "../components/Navbar";
 const Hero = () => {
   return (
     <div className=" w-full overflow-hidden  ">
-      <div className="px-4 md:px-8 bg-gradient-to-r from-[#383838] to-[#0f0f0f]">
-        <nav>
+      <div className=" bg-gradient-to-r from-[#383838] to-[#0f0f0f]">
+        <nav className="px-4 md:px-8">
           <Navbar />
         </nav>
 
         <div className="flex flex-col lg:flex-row items-center lg:items-start w-full max-w-[1200px] mx-auto gap-12 md:gap-16 lg:gap-18 ">
           {/* LEFT: Hero Text */}
-          <div className="lg:w-1/2 text-left">
+          <div className="lg:w-1/2 text-left px-4 lg:px-0">
             <h1 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-medium leading-tight">
               {pageContent.heroSection.heading}
             </h1>
@@ -25,8 +25,8 @@ const Hero = () => {
             </p>
 
             <button
-              className="mt-8 bg-gradient-to-r from-[#60BBEE] to-[#0A72AD] text-white hover:text-gray-800
-                               duration-300 transition-colors font-semibold px-4 py-2 md:px-6 md:py-3 text-sm md:text-base cursor-pointer"
+              className="mt-8 bg-gradient-to-r from-[#60BBEE] to-[#0A72AD] text-white shadow-md shadow-[#131313]
+                        duration-300 transition-colors font-semibold px-4 py-2 md:px-6 md:py-3 text-sm md:text-base cursor-pointer"
             >
               {pageContent.heroSection.ctaButton}
             </button>
@@ -50,12 +50,14 @@ const Hero = () => {
           </div>
 
           {/* RIGHT: Hero Image */}
-          <div className="relative lg:w-1/2 flex flex-col sm:flex-row justify-center lg:justify-end">
-            <img
-              src={assets.heropng}
-              alt="hero"
-              className="w-full max-w-[280px] sm:max-w-md lg:max-w-lg h-auto object-cover mx-auto"
-            />
+          <div className="relative lg:w-1/2 flex flex-col sm:flex-row  justify-center lg:justify-end">
+            <div className="">
+              <img
+                src={assets.heropng}
+                alt="hero"
+                className="w-full sm:w-full lg:max-w-lg h-auto object-cover mx-auto "
+              />
+            </div>
 
             {/* Info Box Overlay */}
             <div
